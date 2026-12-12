@@ -6,7 +6,7 @@ Read before work: `docs/PLAN.md` (schedule, state), `docs/METHOD.md` (formulas, 
 
 - Speak German with Marvin; code, comments, README, report in English.
 - Honesty: never invent numbers, sources or results; every report number comes from a reproducible run (seed, command, file).
-- API keys only in `.env` (Marvin enters them); never in git, logs or chat. Estimate and state cost before every LLM run (Modal budget cap in WORKING_RULES).
+- API keys only in `.env` (Marvin enters them); never in git, logs or chat. Estimate and state cost before every LLM run Caps: Modal max 50 $ of 80 $ credit (Marvin, 23.10.); other provider limit ~30 $.
 - Positive control first, then variants; free scripts, then small LLM runs, then larger.
 - Git: small commits, no attribution lines; repo private until Marvin publishes it.
 - Codex may take clearly bounded code rounds; Claude plans, reviews, checks, commits.
