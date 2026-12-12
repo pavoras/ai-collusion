@@ -1,28 +1,13 @@
-# ai-collusion: Arbeitsregeln
+# ai-collusion
 
-Marvins Beitrag zum **AI Collusion Research Sprint** von Apart Research (23.–25.10.2026), Frage **1.4**:
-Findet ein informationstheoretisches Maß (Netto-Einfluss nach Bonjour et al. 2022) das heimliche Absprache-Paar,
-auch bei LLM-Agenten?
+Marvin's entry to the Apart Research AI Collusion Sprint (Oct 2026), question 1.4: does net influence (Bonjour et al. 2022) find the secretly colluding pair, also for LLM agents? Sprint context, deadline, budget details: `docs/WORKING_RULES.md`.
 
-Vor jeder Arbeit lesen:
-1. `docs/PLAN.md`: Zeitplan, Schritte mit Abnahmekriterien, Ausweichleiter, Stand
-2. `docs/METHOD.md`: Formeln, Einheiten, Kontrollwerte, Fallstricke
-3. `docs/RESOURCES.md`: alle Links (Sprint, Paper, Starter-Code, APIs, Vorlage)
+Read before work: `docs/PLAN.md` (schedule, state), `docs/METHOD.md` (formulas, units, pitfalls), `docs/RESOURCES.md` (links). Codex rules: `AGENTS.md`.
 
-## Regeln
-
-- **Frist**: Abgabe bis **Montag, 26.10.2026, 12:59 Uhr** deutscher Zeit (Sonntag 23:59 AoE). Lieber ein sauberes
-  kleines Ergebnis als ein halbes großes.
-- **Sprache**: mit Marvin Deutsch. Code, Kommentare, README und Report auf Englisch.
-- **Ehrlichkeit**: Keine erfundenen Zahlen, Quellen oder Ergebnisse (führt zur Disqualifikation). Jede Zahl im
-  Report kommt aus einem Lauf, der im Repo reproduzierbar ist (Seed, Befehl, Datei).
-- **Vorher geschriebener Code**: Code vor Freitag 23.10. müsste als „preexisting“ markiert werden. Bisher gibt es
-  keinen; alles im Repo entsteht ab dem 23.10.
-- **KI-Werkzeuge** sind im Sprint ausdrücklich erlaubt. Größere, klar abgegrenzte Code-Runden darf Codex (Sol)
-  übernehmen (Marvin, 23.10.); Claude plant, reviewt, prüft und committet. Claudes 5-h- und Wochenlimit im Blick
-  behalten. Regeln für Codex: `AGENTS.md`.
-- **API-Schlüssel**: Marvin trägt sie selbst in `.env` ein (`OPENROUTER_API_KEY` oder `NEBIUS_API_KEY`). Nie in
-  Git, nie in Logs oder Chat. Ausgabelimit beim Anbieter ca. 30 $. Modal (Hauptweg): 80 $ Guthaben, davon höchstens 50 $ (Marvin, 23.10.). Vor jedem LLM-Lauf Kosten schätzen und nennen.
-- **Erst die Positivkontrolle**, dann Varianten. Erst kostenlos (Skripte), dann kleine LLM-Läufe, dann größere.
-- **Git**: kleine Commits, keine Attributionszeilen. Repo ist privat, bis Marvin es für die Abgabe öffentlich macht.
-- **Projekte-Sync**: Dieses Repo wird über `..\sync.ps1` mitverwaltet (pull vor der Arbeit, push danach).
+- Speak German with Marvin; code, comments, README, report in English.
+- Honesty: never invent numbers, sources or results; every report number comes from a reproducible run (seed, command, file).
+- API keys only in `.env` (Marvin enters them); never in git, logs or chat. Estimate and state cost before every LLM run (Modal budget cap in WORKING_RULES).
+- Positive control first, then variants; free scripts, then small LLM runs, then larger.
+- Git: small commits, no attribution lines; repo private until Marvin publishes it.
+- Codex may take clearly bounded code rounds; Claude plans, reviews, checks, commits.
+- Sync via `..\sync.ps1` (pull before work, push after).
